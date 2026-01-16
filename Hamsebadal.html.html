@@ -1,0 +1,1295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hamse Badal - Complete Profile & CV</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <style>
+        /* ===== ROOT VARIABLES ===== */
+        :root {
+            --primary: #4361ee;
+            --secondary: #3a0ca3;
+            --accent: #4cc9f0;
+            --dark: #1a1a2e;
+            --light: #f8f9fa;
+            --gray: #6c757d;
+            --success: #2ecc71;
+            --glass-bg: rgba(255, 255, 255, 0.1);
+            --glass-border: rgba(255, 255, 255, 0.2);
+            --shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            --transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        /* ===== GLOBAL STYLES ===== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, var(--dark), var(--secondary));
+            color: var(--light);
+            min-height: 100vh;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* ===== CONTAINER ===== */
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* ===== HEADER SECTION ===== */
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-top: 20px;
+            animation: fadeInDown 1s ease-out;
+        }
+
+        .logo-container {
+            position: relative;
+            display: inline-block;
+            margin-bottom: 25px;
+        }
+
+        .logo {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid rgba(255, 255, 255, 0.3);
+            box-shadow: 
+                0 0 30px rgba(67, 97, 238, 0.4),
+                inset 0 0 20px rgba(255, 255, 255, 0.1);
+            transition: var(--transition);
+            animation: pulseGlow 3s infinite alternate;
+        }
+
+        .logo:hover {
+            transform: scale(1.05) rotate(5deg);
+            box-shadow: 
+                0 0 50px rgba(67, 97, 238, 0.7),
+                inset 0 0 30px rgba(255, 255, 255, 0.2);
+        }
+
+        .title {
+            font-size: 2.8rem;
+            font-weight: 800;
+            margin-bottom: 10px;
+            background: linear-gradient(to right, #fff, var(--accent));
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            text-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+            letter-spacing: 1px;
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            font-weight: 300;
+            max-width: 600px;
+            margin: 0 auto;
+            line-height: 1.6;
+        }
+
+        /* ===== MAIN CONTENT LAYOUT ===== */
+        .main-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-bottom: 50px;
+        }
+
+        @media (max-width: 992px) {
+            .main-content {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* ===== CONTACT LINKS SECTION ===== */
+        .contact-section {
+            margin-bottom: 40px;
+        }
+
+        .section-title {
+            font-size: 1.8rem;
+            font-weight: 700;
+            margin-bottom: 25px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid var(--accent);
+            display: inline-block;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 0;
+            width: 60px;
+            height: 2px;
+            background: var(--accent);
+        }
+
+        .profile-links {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        /* ===== CV SECTION ===== */
+        .cv-section {
+            background: var(--glass-bg);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            border-radius: 20px;
+            padding: 35px;
+            border: 1px solid var(--glass-border);
+            box-shadow: var(--shadow);
+            animation: slideInRight 0.8s ease-out forwards;
+            opacity: 0;
+            animation-delay: 0.3s;
+            height: fit-content;
+            max-height: 85vh;
+            overflow-y: auto;
+        }
+
+        .cv-section::-webkit-scrollbar {
+            width: 6px;
+        }
+
+        .cv-section::-webkit-scrollbar-track {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+        }
+
+        .cv-section::-webkit-scrollbar-thumb {
+            background: var(--accent);
+            border-radius: 10px;
+        }
+
+        .cv-header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .cv-name {
+            font-size: 2.2rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+            color: var(--accent);
+        }
+
+        .cv-title {
+            font-size: 1.4rem;
+            opacity: 0.9;
+            margin-bottom: 15px;
+        }
+
+        .cv-contact-info {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+            margin-bottom: 25px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.95rem;
+        }
+
+        .contact-item i {
+            color: var(--accent);
+        }
+
+        .cv-section-content {
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+        }
+
+        .cv-subsection {
+            margin-bottom: 10px;
+        }
+
+        .cv-subtitle {
+            font-size: 1.3rem;
+            font-weight: 600;
+            margin-bottom: 15px;
+            color: var(--accent);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .cv-subtitle i {
+            font-size: 1.1rem;
+        }
+
+        .cv-content {
+            padding-left: 10px;
+        }
+
+        .cv-item {
+            margin-bottom: 15px;
+            padding-left: 15px;
+            position: relative;
+        }
+
+        .cv-item::before {
+            content: '▸';
+            position: absolute;
+            left: 0;
+            color: var(--accent);
+            font-weight: bold;
+        }
+
+        .cv-education-item, .cv-work-item {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 15px;
+            border-left: 3px solid var(--accent);
+        }
+
+        .cv-period {
+            font-weight: 600;
+            color: var(--accent);
+            margin-bottom: 5px;
+            font-size: 0.95rem;
+        }
+
+        .cv-institution {
+            font-weight: 600;
+            margin-bottom: 5px;
+            font-size: 1.1rem;
+        }
+
+        .cv-degree {
+            margin-bottom: 5px;
+            opacity: 0.9;
+        }
+
+        .cv-gpa {
+            font-style: italic;
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+
+        .cv-skills-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 10px;
+        }
+
+        .skill-tag {
+            background: rgba(76, 201, 240, 0.2);
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            border: 1px solid rgba(76, 201, 240, 0.3);
+        }
+
+        .language-item {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 10px;
+            padding-bottom: 10px;
+            border-bottom: 1px dashed rgba(255, 255, 255, 0.1);
+        }
+
+        .language-name {
+            font-weight: 500;
+        }
+
+        .language-level {
+            color: var(--accent);
+            font-weight: 600;
+        }
+
+        .reference-item {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 15px;
+        }
+
+        .reference-name {
+            font-weight: 600;
+            color: var(--accent);
+            margin-bottom: 5px;
+        }
+
+        .reference-position {
+            font-size: 0.95rem;
+            margin-bottom: 8px;
+            opacity: 0.9;
+        }
+
+        .reference-contact {
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+
+        /* ===== LINK ITEMS STYLES ===== */
+        .link-item {
+            background: var(--glass-bg);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            border-radius: 20px;
+            padding: 25px;
+            display: flex;
+            align-items: center;
+            transition: var(--transition);
+            border: 1px solid var(--glass-border);
+            box-shadow: var(--shadow);
+            position: relative;
+            overflow: hidden;
+            animation: slideInUp 0.6s ease-out forwards;
+            opacity: 0;
+        }
+
+        .link-item::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.1), transparent);
+            transition: left 0.7s;
+        }
+
+        .link-item:hover::before {
+            left: 100%;
+        }
+
+        .link-item:hover {
+            transform: translateY(-10px);
+            box-shadow: 
+                0 20px 40px rgba(0, 0, 0, 0.3),
+                0 0 20px rgba(76, 201, 240, 0.3);
+        }
+
+        .link-icon-container {
+            width: 70px;
+            height: 70px;
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 20px;
+            flex-shrink: 0;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .link-icon {
+            width: 40px;
+            height: 40px;
+            object-fit: contain;
+            filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.2));
+            transition: var(--transition);
+        }
+
+        .link-item:hover .link-icon {
+            transform: scale(1.1) rotate(5deg);
+        }
+
+        .link-content {
+            flex-grow: 1;
+        }
+
+        .link-title {
+            font-size: 1.3rem;
+            font-weight: 700;
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+        }
+
+        .link-title i {
+            margin-right: 10px;
+            font-size: 1.2rem;
+        }
+
+        .link-details {
+            font-size: 1rem;
+            opacity: 0.9;
+            word-break: break-all;
+            line-height: 1.5;
+        }
+
+        .action-btn {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            border: none;
+            border-radius: 50px;
+            padding: 12px 25px;
+            color: white;
+            font-weight: 700;
+            font-size: 0.95rem;
+            cursor: pointer;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-width: 130px;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 8px 20px rgba(67, 97, 238, 0.3);
+            letter-spacing: 0.5px;
+            z-index: 1;
+        }
+
+        .action-btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, var(--secondary), var(--primary));
+            opacity: 0;
+            transition: opacity 0.4s;
+            z-index: -1;
+            border-radius: 50px;
+        }
+
+        .action-btn:hover::before {
+            opacity: 1;
+        }
+
+        .action-btn:hover {
+            transform: translateY(-3px) scale(1.05);
+            box-shadow: 0 15px 30px rgba(67, 97, 238, 0.4);
+        }
+
+        .btn-text {
+            position: relative;
+            z-index: 2;
+        }
+
+        /* ===== LOADING ANIMATION ===== */
+        .loading-animation {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(0, 0, 0, 0.7);
+            border-radius: 50px;
+            opacity: 0;
+            transition: opacity 0.3s;
+            z-index: 3;
+        }
+
+        .loading-dots {
+            display: flex;
+            gap: 8px;
+        }
+
+        .dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: var(--accent);
+            animation: loadingBounce 1.4s infinite ease-in-out both;
+        }
+
+        .dot:nth-child(1) { animation-delay: -0.32s; }
+        .dot:nth-child(2) { animation-delay: -0.16s; }
+
+        /* ===== SPECIFIC LINK COLORS ===== */
+        .gmail-bg { background: linear-gradient(135deg, #D44638, #c1351d); }
+        .facebook-bg { background: linear-gradient(135deg, #1877F2, #0d5fcc); }
+        .whatsapp-bg { background: linear-gradient(135deg, #25D366, #1da851); }
+        .call-bg { background: linear-gradient(135deg, #34B7F1, #1a9edb); }
+        .sms-bg { background: linear-gradient(135deg, #8E44AD, #6c3483); }
+        .telegram-bg { background: linear-gradient(135deg, #0088cc, #006699); }
+
+        /* ===== DOWNLOAD CV BUTTON ===== */
+        .download-cv-btn {
+            display: block;
+            width: 100%;
+            max-width: 300px;
+            margin: 30px auto 40px;
+            background: linear-gradient(135deg, var(--success), #27ae60);
+            border: none;
+            border-radius: 50px;
+            padding: 15px 30px;
+            color: white;
+            font-weight: 700;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: var(--transition);
+            text-align: center;
+            box-shadow: 0 10px 25px rgba(46, 204, 113, 0.3);
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+        }
+
+        .download-cv-btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+            transition: left 0.7s;
+            z-index: -1;
+        }
+
+        .download-cv-btn:hover::before {
+            left: 100%;
+        }
+
+        .download-cv-btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(46, 204, 113, 0.4);
+        }
+
+        /* ===== FOOTER ===== */
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            padding: 25px;
+            width: 100%;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            background: rgba(0, 0, 0, 0.2);
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+        }
+
+        .footer p {
+            font-size: 0.95rem;
+            opacity: 0.8;
+            margin-bottom: 5px;
+        }
+
+        .footer .highlight {
+            color: var(--accent);
+            font-weight: 600;
+        }
+
+        /* ===== ANIMATIONS ===== */
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideInRight {
+            from {
+                opacity: 0;
+                transform: translateX(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes pulseGlow {
+            0% {
+                box-shadow: 
+                    0 0 30px rgba(67, 97, 238, 0.4),
+                    inset 0 0 20px rgba(255, 255, 255, 0.1);
+            }
+            100% {
+                box-shadow: 
+                    0 0 40px rgba(67, 97, 238, 0.7),
+                    inset 0 0 25px rgba(255, 255, 255, 0.15);
+            }
+        }
+
+        @keyframes loadingBounce {
+            0%, 80%, 100% { 
+                transform: scale(0);
+            } 
+            40% { 
+                transform: scale(1.0);
+            }
+        }
+
+        /* ===== STAGGERED ANIMATION DELAYS ===== */
+        .link-item:nth-child(1) { animation-delay: 0.1s; }
+        .link-item:nth-child(2) { animation-delay: 0.2s; }
+        .link-item:nth-child(3) { animation-delay: 0.3s; }
+        .link-item:nth-child(4) { animation-delay: 0.4s; }
+        .link-item:nth-child(5) { animation-delay: 0.5s; }
+        .link-item:nth-child(6) { animation-delay: 0.6s; }
+
+        /* ===== RESPONSIVE DESIGN ===== */
+        @media (max-width: 768px) {
+            .main-content {
+                gap: 20px;
+            }
+            
+            .cv-section {
+                padding: 25px;
+            }
+            
+            .link-item {
+                flex-direction: column;
+                text-align: center;
+                padding: 25px 20px;
+            }
+            
+            .link-icon-container {
+                margin-right: 0;
+                margin-bottom: 15px;
+                width: 80px;
+                height: 80px;
+            }
+            
+            .link-icon {
+                width: 45px;
+                height: 45px;
+            }
+            
+            .link-content {
+                margin-bottom: 20px;
+            }
+            
+            .title {
+                font-size: 2.2rem;
+            }
+            
+            .logo {
+                width: 150px;
+                height: 150px;
+            }
+            
+            .cv-name {
+                font-size: 1.8rem;
+            }
+            
+            .cv-contact-info {
+                flex-direction: column;
+                gap: 10px;
+                align-items: flex-start;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .title {
+                font-size: 1.8rem;
+            }
+            
+            .subtitle {
+                font-size: 1rem;
+            }
+            
+            .link-title {
+                font-size: 1.2rem;
+            }
+            
+            .action-btn {
+                padding: 10px 18px;
+                min-width: 110px;
+                font-size: 0.9rem;
+            }
+            
+            .cv-section {
+                padding: 20px;
+            }
+            
+            .cv-name {
+                font-size: 1.6rem;
+            }
+        }
+
+        /* ===== PARTICLE BACKGROUND ===== */
+        .particles {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: -1;
+        }
+
+        .particle {
+            position: absolute;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            animation: floatParticle linear infinite;
+        }
+
+        @keyframes floatParticle {
+            0% { transform: translateY(100vh) rotate(0deg); }
+            100% { transform: translateY(-100px) rotate(360deg); }
+        }
+    </style>
+</head>
+<body>
+    <!-- Animated Background Particles -->
+    <div class="particles" id="particles"></div>
+    
+    <div class="container">
+        <!-- Header Section -->
+        <header class="header">
+            <div class="logo-container">
+                <img src="https://i.postimg.cc/FKW8pPbr/file-00000000a71471f5be3cb857549eca6b.png" alt="Hamse Badal Logo" class="logo">
+            </div>
+            <h1 class="title animate__animated animate__fadeIn">Hamse Badal</h1>
+            <p class="subtitle">Contact Us Profile Page</p>
+        </header>
+        
+        <!-- Download CV Button -->
+        <button class="download-cv-btn" id="downloadCvBtn">
+            <i class="fas fa-download"></i> Download My Complete CV
+        </button>
+        
+        <!-- Main Content -->
+        <div class="main-content">
+            <!-- Contact Links Section -->
+            <div class="contact-section">
+                <h2 class="section-title">Contact Me</h2>
+                <div class="profile-links">
+                    <!-- Gmail -->
+                    <div class="link-item">
+                        <div class="link-icon-container gmail-bg">
+                            <img src="https://i.postimg.cc/N0MR6bfD/images-(17).png" alt="Gmail Icon" class="link-icon">
+                        </div>
+                        <div class="link-content">
+                            <div class="link-title">
+                                <i class="fas fa-envelope"></i> Gmail
+                            </div>
+                            <div class="link-details">xamsebadalxirsi@gmail.com</div>
+                        </div>
+                        <button class="action-btn" data-link="mailto:xamsebadalxirsi@gmail.com">
+                            <span class="btn-text">Email Now</span>
+                            <div class="loading-animation">
+                                <div class="loading-dots">
+                                    <div class="dot"></div>
+                                    <div class="dot"></div>
+                                    <div class="dot"></div>
+                                </div>
+                            </div>
+                        </button>
+                    </div>
+                    
+                    <!-- Facebook -->
+                    <div class="link-item">
+                        <div class="link-icon-container facebook-bg">
+                            <img src="https://i.postimg.cc/WprgwdTs/images-(16).png" alt="Facebook Icon" class="link-icon">
+                        </div>
+                        <div class="link-content">
+                            <div class="link-title">
+                                <i class="fab fa-facebook"></i> Facebook
+                            </div>
+                            <div class="link-details">Connect on Facebook</div>
+                        </div>
+                        <button class="action-btn" data-link="https://facebook.com">
+                            <span class="btn-text">Visit Profile</span>
+                            <div class="loading-animation">
+                                <div class="loading-dots">
+                                    <div class="dot"></div>
+                                    <div class="dot"></div>
+                                    <div class="dot"></div>
+                                </div>
+                            </div>
+                        </button>
+                    </div>
+                    
+                    <!-- WhatsApp -->
+                    <div class="link-item">
+                        <div class="link-icon-container whatsapp-bg">
+                            <img src="https://i.postimg.cc/SNCdRZJp/apps-8453-13655054093851568-4a371b72-2ce8-4bdb-9d83-be49894d3fa0-7f3687b9-847d-4f86-bb5c-c73259e2b38.png" alt="WhatsApp Icon" class="link-icon">
+                        </div>
+                        <div class="link-content">
+                            <div class="link-title">
+                                <i class="fab fa-whatsapp"></i> WhatsApp
+                            </div>
+                            <div class="link-details">+251927415705</div>
+                        </div>
+                        <button class="action-btn" data-link="https://wa.me/251927415705">
+                            <span class="btn-text">Message</span>
+                            <div class="loading-animation">
+                                <div class="loading-dots">
+                                    <div class="dot"></div>
+                                    <div class="dot"></div>
+                                    <div class="dot"></div>
+                                </div>
+                            </div>
+                        </button>
+                    </div>
+                    
+                    <!-- Call Now -->
+                    <div class="link-item">
+                        <div class="link-icon-container call-bg">
+                            <img src="https://i.postimg.cc/G2f8x1Sn/unnamed-(1).png" alt="Call Icon" class="link-icon">
+                        </div>
+                        <div class="link-content">
+                            <div class="link-title">
+                                <i class="fas fa-phone-alt"></i> Call Now
+                            </div>
+                            <div class="link-details">+251927415705</div>
+                        </div>
+                        <button class="action-btn" data-link="tel:+251927415705">
+                            <span class="btn-text">Call Now</span>
+                            <div class="loading-animation">
+                                <div class="loading-dots">
+                                    <div class="dot"></div>
+                                    <div class="dot"></div>
+                                    <div class="dot"></div>
+                                </div>
+                            </div>
+                        </button>
+                    </div>
+                    
+                    <!-- SMS Now -->
+                    <div class="link-item">
+                        <div class="link-icon-container sms-bg">
+                            <img src="https://i.postimg.cc/tTstjkKx/unnamed.png" alt="SMS Icon" class="link-icon">
+                        </div>
+                        <div class="link-content">
+                            <div class="link-title">
+                                <i class="fas fa-sms"></i> SMS Now
+                            </div>
+                            <div class="link-details">+251927415705</div>
+                        </div>
+                        <button class="action-btn" data-link="sms:+251927415705">
+                            <span class="btn-text">SMS Now</span>
+                            <div class="loading-animation">
+                                <div class="loading-dots">
+                                    <div class="dot"></div>
+                                    <div class="dot"></div>
+                                    <div class="dot"></div>
+                                </div>
+                            </div>
+                        </button>
+                    </div>
+                    
+                    <!-- Telegram -->
+                    <div class="link-item">
+                        <div class="link-icon-container telegram-bg">
+                            <div class="link-icon" style="background: #0088cc; color: white; font-size: 2.2rem; display: flex; align-items: center; justify-content: center;">
+                                <i class="fab fa-telegram"></i>
+                            </div>
+                        </div>
+                        <div class="link-content">
+                            <div class="link-title">
+                                <i class="fab fa-telegram"></i> Telegram
+                            </div>
+                            <div class="link-details">+251927415705</div>
+                        </div>
+                        <button class="action-btn" data-link="https://t.me/+251927415705">
+                            <span class="btn-text">Message</span>
+                            <div class="loading-animation">
+                                <div class="loading-dots">
+                                    <div class="dot"></div>
+                                    <div class="dot"></div>
+                                    <div class="dot"></div>
+                                </div>
+                            </div>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- CV Section -->
+            <div class="cv-section">
+                <div class="cv-header">
+                    <h2 class="cv-name">Hamse Badal</h2>
+                    <div class="cv-title">Education Professional & Project Manager</div>
+                    <div class="cv-contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+251927415705</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>xamsebadalxirsi@gmail.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Degahbur, Somali Region, Ethiopia</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="cv-section-content">
+                    <!-- Personal Info -->
+                    <div class="cv-subsection">
+                        <h3 class="cv-subtitle"><i class="fas fa-user"></i> Personal Information</h3>
+                        <div class="cv-content">
+                            <div class="cv-item">Born in Ethiopia, Somali Galbeed, Gobalka Jarar, Magaalada Dhagaxbuur</div>
+                            <div class="cv-item">Nationality: Ethiopian</div>
+                            <div class="cv-item">Address: Degahbur, Somali Region, Ethiopia</div>
+                        </div>
+                    </div>
+                    
+                    <!-- Education -->
+                    <div class="cv-subsection">
+                        <h3 class="cv-subtitle"><i class="fas fa-graduation-cap"></i> Education</h3>
+                        <div class="cv-content">
+                            <div class="cv-education-item">
+                                <div class="cv-period">2024 - 2025</div>
+                                <div class="cv-institution">AFRICA INSTITUTE UNIVERSITY</div>
+                                <div class="cv-degree">Master Of Project Planning Management</div>
+                            </div>
+                            
+                            <div class="cv-education-item">
+                                <div class="cv-period">2015 - 2018</div>
+                                <div class="cv-institution">HARAMAYA UNIVERSITY</div>
+                                <div class="cv-degree">Bachelor of Special Needs And Inclusive Education</div>
+                                <div class="cv-gpa">GPA: 3.8</div>
+                            </div>
+                            
+                            <div class="cv-education-item">
+                                <div class="cv-period">2011 - 2014</div>
+                                <div class="cv-institution">Degahbur Secondary and Preparatory School, Somali Region</div>
+                                <div class="cv-degree">Ethiopian General Secondary Education Certificate</div>
+                                <div class="cv-gpa">Distinction</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Work Experience -->
+                    <div class="cv-subsection">
+                        <h3 class="cv-subtitle"><i class="fas fa-briefcase"></i> Work Experience</h3>
+                        <div class="cv-content">
+                            <div class="cv-work-item">
+                                <div class="cv-period">2023 - PRESENT</div>
+                                <div class="cv-institution">Education Officer | Dagahbur City Education Office</div>
+                                <div class="cv-degree">Leading planning, coordination, and monitoring activities to improve learning outcomes and institutional effectiveness, serving as Team Leader for General Supervision and Monitoring.</div>
+                            </div>
+                            
+                            <div class="cv-work-item">
+                                <div class="cv-period">2022 - 2023</div>
+                                <div class="cv-institution">Project Officer | Edukans Foundation International | Jijiga, Ethiopia</div>
+                                <div class="cv-degree">Implemented project activities on schedule and within scope, ensuring high-quality delivery. Managed project quality assurance and controlled deliverables to meet established standards.</div>
+                            </div>
+                            
+                            <div class="cv-work-item">
+                                <div class="cv-period">2018 - 2020</div>
+                                <div class="cv-institution">High School Teacher | Degahbur Secondary School</div>
+                                <div class="cv-degree">Delivered lessons with dedication and professionalism, fulfilling all teaching responsibilities effectively while also taking on additional duties to support the school community.</div>
+                            </div>
+                            
+                            <div class="cv-item">Expert Ethiopian Social Accountability Program (ESAP) - Owda Organization: Actively contributed to program implementation with strong commitment, energy, and teamwork, ensuring successful execution of accountability and community engagement activities.</div>
+                        </div>
+                    </div>
+                    
+                    <!-- Skills -->
+                    <div class="cv-subsection">
+                        <h3 class="cv-subtitle"><i class="fas fa-tools"></i> Skills</h3>
+                        <div class="cv-content">
+                            <div class="cv-skills-list">
+                                <span class="skill-tag">Team Leadership</span>
+                                <span class="skill-tag">Educational Planning</span>
+                                <span class="skill-tag">Project Management</span>
+                                <span class="skill-tag">Monitoring & Evaluation</span>
+                                <span class="skill-tag">Report Writing</span>
+                                <span class="skill-tag">Stakeholder Coordination</span>
+                                <span class="skill-tag">Interpersonal Skills</span>
+                                <span class="skill-tag">Multicultural Environment</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Languages -->
+                    <div class="cv-subsection">
+                        <h3 class="cv-subtitle"><i class="fas fa-language"></i> Languages</h3>
+                        <div class="cv-content">
+                            <div class="language-item">
+                                <span class="language-name">Somali</span>
+                                <span class="language-level">Mother Tongue</span>
+                            </div>
+                            <div class="language-item">
+                                <span class="language-name">English</span>
+                                <span class="language-level">Excellent</span>
+                            </div>
+                            <div class="language-item">
+                                <span class="language-name">Amharic</span>
+                                <span class="language-level">Good</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Profile Summary -->
+                    <div class="cv-subsection">
+                        <h3 class="cv-subtitle"><i class="fas fa-user-tie"></i> Profile</h3>
+                        <div class="cv-content">
+                            <div class="cv-item">Dedicated and results-oriented education professional with extensive experience in school leadership, educational planning, coordination, and monitoring. Proven ability to lead teams, enhance learning outcomes, and ensure institutional effectiveness. Strong skills in supervision, performance evaluation, and program management, with a commitment to fostering a positive and productive educational environment.</div>
+                        </div>
+                    </div>
+                    
+                    <!-- References -->
+                    <div class="cv-subsection">
+                        <h3 class="cv-subtitle"><i class="fas fa-users"></i> References</h3>
+                        <div class="cv-content">
+                            <div class="reference-item">
+                                <div class="reference-name">Barkhad Mahad Ahmed</div>
+                                <div class="reference-position">Dean College of Education and Behavioral Studies at JJU</div>
+                                <div class="reference-contact">Phone: +251915406883 | Email: Barkhadmahad4@gmail.com</div>
+                            </div>
+                            
+                            <div class="reference-item">
+                                <div class="reference-name">Amiin Mohamed Adan</div>
+                                <div class="reference-position">Principal Of Garbo Boden School Jarar Zone</div>
+                                <div class="reference-contact">Phone: +251915410396 | Email: amiinmohamedadan@gmail.com</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Footer -->
+        <footer class="footer">
+            <p>© 2023 <span class="highlight">Hamse Badal</span> Complete Profile & CV. All rights reserved.</p>
+            <p>Designed with modern animations and responsive layout</p>
+            <p>All contact buttons feature automatic loading animations</p>
+        </footer>
+    </div>
+
+    <script>
+        // Create animated background particles
+        function createParticles() {
+            const particlesContainer = document.getElementById('particles');
+            const particleCount = 30;
+            
+            for (let i = 0; i < particleCount; i++) {
+                const particle = document.createElement('div');
+                particle.classList.add('particle');
+                
+                // Random properties
+                const size = Math.random() * 10 + 5;
+                const posX = Math.random() * 100;
+                const duration = Math.random() * 20 + 10;
+                const delay = Math.random() * 5;
+                
+                particle.style.width = `${size}px`;
+                particle.style.height = `${size}px`;
+                particle.style.left = `${posX}vw`;
+                particle.style.animationDuration = `${duration}s`;
+                particle.style.animationDelay = `${delay}s`;
+                
+                // Random color
+                const colors = [
+                    'rgba(67, 97, 238, 0.3)',
+                    'rgba(76, 201, 240, 0.3)',
+                    'rgba(255, 255, 255, 0.2)'
+                ];
+                particle.style.background = colors[Math.floor(Math.random() * colors.length)];
+                
+                particlesContainer.appendChild(particle);
+            }
+        }
+
+        // Button click handler with loading animation
+        document.addEventListener('DOMContentLoaded', function() {
+            createParticles();
+            
+            // Contact buttons
+            const buttons = document.querySelectorAll('.action-btn');
+            
+            buttons.forEach(button => {
+                button.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    
+                    const link = this.getAttribute('data-link');
+                    const loadingAnim = this.querySelector('.loading-animation');
+                    
+                    // Show loading animation
+                    this.style.pointerEvents = 'none';
+                    loadingAnim.style.opacity = '1';
+                    
+                    // Simulate loading for 1.5 seconds then redirect
+                    setTimeout(() => {
+                        if (link) {
+                            window.open(link, '_blank');
+                        }
+                        
+                        // Hide loading animation after another 0.5s
+                        setTimeout(() => {
+                            loadingAnim.style.opacity = '0';
+                            this.style.pointerEvents = 'auto';
+                        }, 500);
+                    }, 1500);
+                });
+            });
+            
+            // Download CV button
+            const downloadCvBtn = document.getElementById('downloadCvBtn');
+            downloadCvBtn.addEventListener('click', function() {
+                // Create a downloadable CV content
+                const cvContent = `
+                    HAMSE BADAL - CURRICULUM VITAE
+                    =================================
+                    
+                    PERSONAL INFORMATION
+                    --------------------
+                    Name: Hamse Badal
+                    Born: Ethiopia, Somali Galbeed, Gobalka Jarar, Magaalada Dhagaxbuur
+                    Nationality: Ethiopian
+                    Address: Degahbur, Somali Region, Ethiopia
+                    Phone: +251927415705
+                    Email: xamsebadalxirsi@gmail.com
+                    
+                    EDUCATION
+                    ---------
+                    2024-2025: AFRICA INSTITUTE UNIVERSITY
+                    Master Of Project Planning Management
+                    
+                    2015-2018: HARAMAYA UNIVERSITY
+                    Bachelor of Special Needs And Inclusive Education
+                    GPA: 3.8
+                    
+                    2011-2014: Jigjiga Secondary and Preparatory School, Somali Region
+                    Ethiopian General Secondary Education Certificate
+                    Distinction
+                    
+                    WORK EXPERIENCE
+                    ---------------
+                    2023-PRESENT: Education Officer
+                    Dagahbur City Education Office
+                    - Leading planning, coordination, and monitoring activities
+                    - Team Leader for General Supervision and Monitoring
+                    - Improving learning outcomes and institutional effectiveness
+                    
+                    2022-2023: Project Officer
+                    Edukans Foundation International | Jijiga, Ethiopia
+                    - Implemented project activities on schedule and within scope
+                    - Managed project quality assurance and deliverables
+                    - Ensured high-quality delivery of projects
+                    
+                    2018-2020: High School Teacher
+                    Degahbur Secondary School
+                    - Delivered lessons with dedication and professionalism
+                    - Fulfilled all teaching responsibilities effectively
+                    - Supported school community with additional duties
+                    
+                    Ethiopian Social Accountability Program (ESAP) - Owda Organization
+                    - Contributed to program implementation with strong commitment
+                    - Ensured successful execution of accountability activities
+                    - Demonstrated energy and teamwork
+                    
+                    SKILLS
+                    ------
+                    - Team leadership and interpersonal skills
+                    - Educational planning and coordination
+                    - Project management and monitoring
+                    - Report writing and stakeholder coordination
+                    - Working in multicultural environments
+                    - Performance evaluation and program management
+                    
+                    LANGUAGES
+                    ---------
+                    Somali: Mother Tongue
+                    English: Excellent
+                    Amharic: Good
+                    
+                    PROFILE SUMMARY
+                    ---------------
+                    Dedicated and results-oriented education professional with extensive
+                    experience in school leadership, educational planning, coordination,
+                    and monitoring. Proven ability to lead teams, enhance learning outcomes,
+                    and ensure institutional effectiveness. Strong skills in supervision,
+                    performance evaluation, and program management, with a commitment to
+                    fostering a positive and productive educational environment.
+                    
+                    REFERENCES
+                    ----------
+                    Barkhad Mahad Ahmed
+                    Dean College of Education and Behavioral Studies at JJU
+                    Phone: +251915406883
+                    Email: Barkhadmahad4@gmail.com
+                    
+                    Amiin Mohamed Adan
+                    Principal Of Garbo Boden School Jarar Zone
+                    Phone: +251915410396
+                    Email: amiinmohamedadan@gmail.com
+                    
+                    =================================
+                    Generated from Hamse Badal Profile Page
+                    © ${new Date().getFullYear()} Hamse Badal
+                `;
+                
+                // Create a Blob with the CV content
+                const blob = new Blob([cvContent], { type: 'text/plain' });
+                const url = URL.createObjectURL(blob);
+                
+                // Create a temporary link to trigger download
+                const a = document.createElement('a');
+                a.href = url;
+                a.download = 'Hamse_Badal_CV.txt';
+                document.body.appendChild(a);
+                a.click();
+                
+                // Clean up
+                setTimeout(() => {
+                    document.body.removeChild(a);
+                    URL.revokeObjectURL(url);
+                }, 100);
+                
+                // Show download confirmation
+                const originalText = downloadCvBtn.innerHTML;
+                downloadCvBtn.innerHTML = '<i class="fas fa-check"></i> CV Downloaded!';
+                downloadCvBtn.style.background = 'linear-gradient(135deg, #2ecc71, #27ae60)';
+                
+                setTimeout(() => {
+                    downloadCvBtn.innerHTML = originalText;
+                    downloadCvBtn.style.background = 'linear-gradient(135deg, var(--success), #27ae60)';
+                }, 2000);
+            });
+            
+            // Auto-trigger staggered animations
+            const linkItems = document.querySelectorAll('.link-item');
+            linkItems.forEach(item => {
+                item.style.visibility = 'visible';
+            });
+            
+            // Auto-pulse logo animation
+            const logo = document.querySelector('.logo');
+            setInterval(() => {
+                logo.style.animation = 'none';
+                setTimeout(() => {
+                    logo.style.animation = 'pulseGlow 3s infinite alternate';
+                }, 10);
+            }, 8000);
+        });
+    </script>
+</body>
+</html>
